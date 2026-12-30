@@ -1,19 +1,24 @@
 ### Hi, I'm Marcos 👋
 
-Senior Software Engineer, Release & Reliability at [Nethermind](https://github.com/NethermindEth), based in Buenos Aires.
+I'm a software engineer at [Nethermind](https://github.com/NethermindEth), based in Buenos Aires. I work on the [Nethermind Ethereum client](https://github.com/NethermindEth/nethermind) and the tools around it.
 
-I run releases for the [Nethermind execution client](https://github.com/NethermindEth/nethermind). Nothing reaches node operators until it has passed our soak fleets on mainnet, Gnosis, Sepolia, Hoodi and OP networks. Most days that means:
+**At work**
 
-- **Release engineering:** release branches, backports, smoke-test triage, and separating real client bugs from CI noise.
-- **Test infrastructure:** Terraform-managed node fleets on GCP, self-hosted CI runners, and Prometheus/Loki dashboards with alerts for stalls and memory.
-- **Fork days:** live monitoring of every node's health and chain agreement during network upgrades.
-- **Client fixes:** sync, pruning, txpool, networking and JSON-RPC hardening.
-- **AI tooling for the team:** LLM pull-request review in CI, and routing CI failures to the engineer responsible.
+- **AI tooling:** I built the core team's MCP server, which gives engineers and coding agents safe, audited access to our nodes. I also added LLM pull-request review to CI, and routing that sends CI failures to the right person.
+- **Releases:** I lead a team of three that tests and ships the client. Most of the job is telling a real bug from noise.
+- **Infrastructure:** node fleets on GCP with Terraform, Kubernetes, CI runners, Prometheus and Grafana.
+- **Client fixes:** sync, pruning, transaction pool and JSON-RPC, in C#.
+- **Earlier:** I led the first team on [Juno](https://github.com/NethermindEth/juno), our Starknet client in Go, and worked on [Sedge](https://github.com/NethermindEth/sedge), which sets up a node or validator with one command.
 
-Before that I was one of the first engineers on [Juno](https://github.com/NethermindEth/juno), Nethermind's Starknet full node in Go, and I've worked on [Sedge](https://github.com/NethermindEth/sedge), a one-command node and validator setup tool.
+**On my own time**
 
-**Public numbers:** 118 merged PRs in `nethermind`, 104 in `sedge` and 32 in `juno`, plus 250+ PR reviews in `nethermind`.
+- [payverge](https://github.com/stdevMac/payverge): an open-source restaurant platform that takes cards and USDC. Go and Next.js.
+- [orb-audio](https://github.com/stdevMac/orb-audio): describe a sound, get a sound effect. Built for AI agents.
+- [plughive](https://github.com/stdevMac/plughive): one local MCP endpoint for all your agents, with your own keys.
+- [maintainer-skills](https://github.com/stdevMac/maintainer-skills): agent skills for triaging issues, fixing them with tests and reviewing PRs.
+- [grok-in-codex](https://github.com/stdevMac/grok-in-codex): hand off reviews and tasks from Codex to Grok.
+- [tiny-voca-es](https://github.com/stdevMac/tiny-voca): a small Spanish text-to-speech model that [runs in your browser](https://stdevmac.github.io/tiny-voca/). Based on [tiny-voca](https://github.com/n4ze3m/tiny-voca) by Muhammed Nazeem.
 
-**On my own time:** [Payverge](https://github.com/stdevMac/payverge), an open-source restaurant operating system in Go and Next.js, and small developer tools such as [grok-in-codex](https://github.com/stdevMac/grok-in-codex).
+Mostly Go, C#, Python and TypeScript.
 
-🌐 [marcosmaceo.com](https://marcosmaceo.com) · 💼 [LinkedIn](https://www.linkedin.com/in/marcos-maceo/)
+[marcosmaceo.com](https://marcosmaceo.com) · [LinkedIn](https://www.linkedin.com/in/marcos-maceo/) · [X](https://x.com/maceo_eth)
